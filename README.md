@@ -6,7 +6,7 @@ Each Milestone folder contains projects that showcase my growth, skills, and cre
 
 ---
 
-## My Progress
+## My Progress:
 
 | Milestone  | Project                                                                                             | Language / Tools                     | Description                                                                                              | Score  |
 |:----------:|-----------------------------------------------------------------------------------------------------|--------------------------------------|----------------------------------------------------------------------------------------------------------|:------:|
@@ -27,7 +27,7 @@ Each Milestone folder contains projects that showcase my growth, skills, and cre
 | 06         | [ft_transcendence](https://github.com/um6p-rackets)             | NestJs, NextJs, PostreSQL, RabbitMQ, Nginx, Docker, VM, UNIX                                     | UM6P Rackets is a microservice-driven web platform designed for managing campus racket sports clubs, real-time match tracking, dynamic player rankings (leaderboard), and instant notifications.                              | 125%   |
 ---
 
-## About Me
+## About Me:
 
 I'm a Software Engineering student at `1337 Coding School` | `42 Network` | `UM6P University Mohammed VI Polytechnic` Benguerir (White Promo 2024).  
 I enjoy tackling complex problems, optimizing code, and exploring creative solutions in low-level programming, system design, and algorithmic challenges.  
@@ -37,6 +37,6 @@ Feel free to explore my work, or learning more, don't hesitate to reach out!
 
 ---
 
-## Best Book to Get Deeper into C Programming in Linux
+## Best Book to Get Deeper into C Programming in Linux:
 
 [The Linux Programming Interface](https://github.com/Abdellah-Nsila/42Cursus/blob/master/Sources/The%20Linux%20Programming%20Interface.pdf).
