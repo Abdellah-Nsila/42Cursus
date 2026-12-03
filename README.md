@@ -25,8 +25,7 @@ Each Milestone folder contains projects that showcase my growth, skills, and cre
 | 05         | [Webserv](https://github.com/Web-serv-42/Webserv)             | C, C++, UNIX, Python, PHP                                    | This project is about writing your own HTTP server.                              | 125%   |
 | 05         | [Inception](https://github.com/Abdellah-Nsila/Inception)             | Docker, VM, UNIX,                                     | This project consists of having you set up a small infrastructure composed of different services under specific rules                              | 125%   |
 | 06         | [ft_transcendence](https://github.com/um6p-rackets)             | NestJs, NextJs, PostreSQL, RabbitMQ, Nginx, Docker, VM, UNIX                                     | UM6P Rackets is a microservice-driven web platform designed for managing campus racket sports clubs, real-time match tracking, dynamic player rankings (leaderboard), and instant notifications.                              | 125%   |
----
-| 06         | [ft_resume](https://www.linkedin.com/in/abdellah-nsila-149ba0439/)             | CV, Overleaf                                     | Professional Linkdin profile + CV That match a job offer + interview simulation + feedback                           | 125%   |
+| 06         | [ft_resume](https://www.linkedin.com/in/abdellah-nsila-149ba0439/)             | Linkdin, CV, Overleaf                                     | Professional Linkdin profile + CV That match a job offer + interview simulation + feedback                           | 125%   |
 ---
 
 ## About Me:
